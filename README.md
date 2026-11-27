@@ -92,7 +92,7 @@ patterns support further international expansion.
 ## Repository Contents
 
 - Power BI report (`.pbix`)
-- online retail dataset ('.csv')
+- online retail (.xlsx )
 - Project documentation (`README.md`)
 
 ## Dataset Source
